@@ -44,10 +44,28 @@
   }
 }
 
-/* Card overrides */
-.card {
-  min-width: 200px;
-  max-width: 260px;
+/* Card overrides: keep all project cards on one row, sharing the width equally */
+ul.card-list {
+  flex-wrap: nowrap;
+  gap: 1em;
+}
+
+ul.card-list li.card {
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  margin-right: 0;
+}
+
+/* Stack cards on narrow screens */
+@media (max-width: 600px) {
+  ul.card-list {
+    flex-wrap: wrap;
+  }
+
+  ul.card-list li.card {
+    flex-basis: 100%;
+  }
 }
 
 .card .header {
