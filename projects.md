@@ -3,6 +3,20 @@ layout: post
 title: Projects
 ---
 
+## Follow The Money {#follow-the-money}
+
+**Tools:** Python (DuckDB, pandas), JavaScript (D3, d3-sankey, MiniSearch), GitHub Pages
+
+**Key Questions:**
+- Which major donors fund which Super PACs, and which federal candidates do those Super PACs spend for or against?
+- How can a dense, tangled money network be made readable for the public?
+
+![Follow The Money](/images/follow_the_money.png)
+
+[View Project Website](https://sinangrehan.github.io/follow-the-money/) or [View on GitHub](https://github.com/sinangrehan/follow-the-money)
+
+Follow The Money is an interactive visualization of how money flowed from donors to Super PACs to federal campaigns during the 2020 election cycle. I processed the OpenSecrets 2020 bulk data (individual contributions, committees, and independent expenditures) with DuckDB and pandas, filtering to donors who gave at least $5 million to Super PACs, and exported the resulting donor → Super PAC → candidate network as JSON. The front end is built in D3 with a d3-sankey layout: a static version of this diagram was far too cluttered to read, so the interactive version lets users search for any donor, Super PAC, or candidate (powered by MiniSearch) to isolate its path through the network, hover over nodes and links for dollar amounts, and filter spending by whether it supported or opposed a candidate. The site is deployed with a GitHub Actions workflow to GitHub Pages.
+
 ## Data Centers Next Door {#data-centers}
 
 **Tools:** Python, R, Shiny, GeoPandas

@@ -9,7 +9,7 @@ I'm passionate about **civic tech**: using software and data to make government 
 
 ## What I'm working on
 
-Right now I'm focused on **Data Centers Next Door**, a project exploring data centers in the Chicago metro area and their cost of living implications. More to come soon.
+Most recently I built **[Follow The Money](https://sinangrehan.github.io/follow-the-money/)**, an interactive D3 visualization that traces how Super PAC money flowed from major donors to federal campaigns in the 2020 election cycle. Before that, I worked on **Data Centers Next Door**, a project exploring data centers in the Chicago metro area and their cost of living implications. See all of my work on the [projects](/projects) page.
 
 ## Get in touch
 

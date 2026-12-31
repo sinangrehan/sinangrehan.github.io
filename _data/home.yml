@@ -6,6 +6,11 @@ navbar_entries:
   - title: projects
     url: projects
 project_entries:
+  - title: Follow The Money
+    url: projects#follow-the-money
+    desc: An interactive Sankey diagram tracing Super PAC money from donors to federal campaigns in 2020.
+    highlight: Completed
+    image: /images/follow_the_money.png
   - title: Data Centers Next Door
     url: projects#data-centers
     desc: Exploring the cost of living implications of data centers in the Chicago metro area.
